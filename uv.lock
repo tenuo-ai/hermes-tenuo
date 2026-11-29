@@ -332,8 +332,8 @@ requires-dist = [
     { name = "pytest-asyncio", marker = "extra == 'dev'" },
     { name = "pyyaml", marker = "extra == 'mcp'", specifier = ">=6,<7" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.1.0" },
-    { name = "tenuo", specifier = ">=0.3.9,<0.4" },
-    { name = "tenuo", extras = ["cloud"], marker = "python_full_version < '3.14' and extra == 'cloud'", specifier = ">=0.3.9,<0.4" },
+    { name = "tenuo", specifier = ">=0.3.8,<0.4" },
+    { name = "tenuo", extras = ["cloud"], marker = "python_full_version < '3.14' and extra == 'cloud'", specifier = ">=0.3.8,<0.4" },
 ]
 provides-extras = ["mcp", "cloud", "dev"]
 
