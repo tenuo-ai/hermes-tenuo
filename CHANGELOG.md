@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.4.3 - 2026-12-04
+
+- Require Tenuo SDK 0.3.10 or later (below 0.4).
 
 - Require Tenuo SDK 0.3.10 or later (below 0.4).
 
@@ -19,6 +21,9 @@
 - `hermes-tenuo mint --plan PLAN.json` mints a warrant that can delegate under a delegation
   plan and prints the `delegation_plan` setting. `hermes-tenuo doctor` lists what each depth
   of a plan may do.
+- `hermes-tenuo mint` names the config and `.env` files of the Hermes home it ran for, and
+  ends with the check and the restart step: a running gateway keeps its old settings until
+  it is restarted. With a home other than the default, the printed commands name it.
 - Audit log: a call to a tool with a use limit records the use (`"use": {"count", "limit",
   "grant"}`), and `hermes-tenuo audit` shows it. The decision and completion records of a
   call are matched per session, so calls from different sessions that carry the same
@@ -27,6 +32,8 @@
 - A delegated child that Hermes continues under a new session id keeps its own grant and
   its use count.
 - A delegation plan file that repeats a key is refused.
+- Hands works with Hermes versions that pass new arguments to the command wrapper.
+- README and catalog description lead with what the plugin is for.
 
 ## 0.4.2 - 2026-11-17
 
