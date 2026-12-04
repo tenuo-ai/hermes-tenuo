@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Require Tenuo SDK 0.3.10 or later (below 0.4).
+
 - Fix every tool call being blocked as an installation conflict after
   `hermes plugins enable` on Hermes 0.23. Hermes also installs an enabled plugin as a
   package from its own copy of the checkout; a copy holding the same code is now treated
